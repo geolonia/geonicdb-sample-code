@@ -33,12 +33,14 @@ async function executeToolCall(toolName, toolInput) {
   // NGSI-LD geo-query: georel=near;maxDistance==<m>&geometry=Point&coordinates=[lon,lat]
   const coords = JSON.stringify([longitude, latitude]);
   const params = new URLSearchParams({
-    type: type || "OffStreetParking",
     georel: `near;maxDistance==${maxDistance || 500}`,
     geometry: "Point",
     coordinates: coords,
     limit: String(limit || 20),
   });
+  if (type) {
+    params.set("type", type);
+  }
 
   const url = `${GEONICDB_URL}/ngsi-ld/v1/entities?${params}`;
   console.log(`\n[Tool Execution] GET ${url}`);

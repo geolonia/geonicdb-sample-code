@@ -1,0 +1,23 @@
+{
+  "name": "geonicdb-sample-code",
+  "version": "1.0.0",
+  "description": "GeonicDB AI連携サンプルコード (tools.json / search_by_location)",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/geolonia/geonicdb-sample-code.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/geolonia/geonicdb-sample-code/issues"
+  },
+  "homepage": "https://github.com/geolonia/geonicdb-sample-code#readme",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.106.0"
+  }
+}
